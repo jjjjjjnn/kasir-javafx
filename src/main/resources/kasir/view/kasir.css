@@ -1,0 +1,81 @@
+.root-pane {
+    -fx-background-color: #f5f7fa;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.judul {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3a5f;
+}
+
+.subjudul {
+    -fx-text-fill: #6b7a90;
+}
+
+.label-field {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.header-kolom {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3a5f;
+    -fx-font-size: 14px;
+}
+
+.text-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #c9d3e0;
+    -fx-padding: 6 10 6 10;
+}
+
+.text-field:focused {
+    -fx-border-color: #2f80ed;
+}
+
+.check-box {
+    -fx-text-fill: #2c3e50;
+}
+
+.pesan-error {
+    -fx-text-fill: #d63031;
+    -fx-font-size: 13px;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 22 8 22;
+    -fx-cursor: hand;
+}
+
+.btn-hitung { -fx-background-color: #2f80ed; }
+.btn-hitung:hover { -fx-background-color: #1c66c9; }
+
+.btn-reset { -fx-background-color: #f2994a; }
+.btn-reset:hover { -fx-background-color: #d9822f; }
+
+.btn-keluar { -fx-background-color: #eb5757; }
+.btn-keluar:hover { -fx-background-color: #cf3f3f; }
+
+.ringkasan-box {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #dde4ee;
+    -fx-border-radius: 8;
+    -fx-padding: 14;
+}
+
+.ringkasan-isi {
+    -fx-text-fill: #2c3e50;
+}
+
+.total {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #27ae60;
+}
